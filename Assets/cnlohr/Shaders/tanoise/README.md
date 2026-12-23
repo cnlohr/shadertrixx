@@ -4,7 +4,7 @@ Texture-assisted, extremely fast smooth multidimensional noise.
 
 tanoise -> Extremely fast noise that does repeat, but "feels" like perlin noise... Ok, not perlin but smooth noise.  It can be used like perlin noise in many applications. Rewritten to avoid license issues.
 
-![Demo Image](https://raw.githubusercontent.com/cnlohr/shadertrixx/main/Assets/tanoise/demo.png)
+![Demo Image](https://raw.githubusercontent.com/cnlohr/shadertrixx/refs/heads/main/Assets/cnlohr/Shaders/tanoise/tanoise.png)
 
 Above is a picture of it in-use, with 4 layers are only 4 texture lookups and a handful of calls.  The above is shaded with:
 
